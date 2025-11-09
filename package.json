@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "bedrock-protocol": "^3.50.0",
+    "bedrock-provider": "^3.1.0",
+    "leveldb-zlib": "^1.2.0",
+    "minecraft-protocol": "^1.62.0",
+    "properties-reader": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/properties-reader": "^2.1.3"
+  }
+}
